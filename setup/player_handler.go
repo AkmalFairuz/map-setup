@@ -113,6 +113,7 @@ func (ph *PlayerHandler) HandleChat(ctx *player.Context, message *string) {
 			"bf":   NewBedFightSetup,
 			"cpvp": NewCrystalPVPSetup,
 			"hunt": NewPresentHuntSetup,
+			"pof":  NewPillarsSetup,
 		}
 
 		game := parts[1]
